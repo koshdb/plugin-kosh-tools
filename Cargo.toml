@@ -1,0 +1,13 @@
+[package]
+name = "kosh-tools"
+description = "Local editor tools for Kosh"
+version = "0.6.2"
+edition = "2024"
+authors = ["Amit Anand"]
+license = "Apache-2.0"
+repository = "https://github.com/koshdb/plugin-kosh-tools"
+publish = false
+
+[dependencies]
+serde_json = "1"
+semver = "1"
